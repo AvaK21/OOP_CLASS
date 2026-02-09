@@ -1,0 +1,4 @@
+C:\Users\ava\OneDrive\Documents\OOP\OOP_TEST_PROJECT\x64\Debug\OOP_TEST_PROJECT.vcxproj.CopyComplete
+C:\Users\ava\OneDrive\Documents\OOP\OOP_TEST_PROJECT\x64\Debug\OOP_TEST_PROJECT.exe
+C:\Users\ava\OneDrive\Documents\OOP\OOP_TEST_PROJECT\x64\Debug\gtest.pdb
+C:\Users\ava\OneDrive\Documents\OOP\OOP_TEST_PROJECT\x64\Debug\gtest_main.pdb

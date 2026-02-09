@@ -1,0 +1,39 @@
+﻿  Maze.cpp
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,35): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,51): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,69): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,87): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(136,41): warning C4227: anachronism used: qualifiers on reference are ignored
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(136,57): warning C4227: anachronism used: qualifiers on reference are ignored
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(136,75): warning C4227: anachronism used: qualifiers on reference are ignored
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(136,93): warning C4227: anachronism used: qualifiers on reference are ignored
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(166,22): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(166,30): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(193,23): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(193,31): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(201,22): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(201,30): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.cpp(212,32): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+  Maze_Project.cpp
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,35): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze_Project.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,51): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze_Project.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,69): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze_Project.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\Maze.hpp(28,87): warning C4227: anachronism used: qualifiers on reference are ignored
+  (compiling source file 'Maze_Project.cpp')
+  
+  Generating Code...
+  Maze_Project.vcxproj -> C:\Users\ava\OneDrive\Documents\OOP\Maze_Project\x64\Debug\Maze_Project.exe

@@ -1,0 +1,32 @@
+﻿  main.cpp
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(11,33): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+      C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(11,33):
+      the template instantiation context (the oldest one first) is
+          C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(23,5):
+          see reference to function template instantiation 'void display<int>(Table<int>)' being compiled
+  
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(11,31): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(74,10): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(74,10):
+      the template instantiation context (the oldest one first) is
+          C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(21,16):
+          see reference to class template instantiation 'Table<int>' being compiled
+          C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(67,49):
+          while compiling class template member function 'Table<int>::Table(const Table<int> &)'
+              C:\Users\ava\OneDrive\Documents\OOP\Table_Test\main.cpp(23,12):
+              see the first reference to 'Table<int>::Table' in 'main'
+  
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(74,7): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(74,36): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\ava\OneDrive\Documents\OOP\Table_Test\Table.hpp(74,33): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  pch.cpp
+  test.cpp
+  Generating Code...
+  Table_Test.vcxproj -> C:\Users\ava\OneDrive\Documents\OOP\Table_project\x64\Debug\Table_Test.exe

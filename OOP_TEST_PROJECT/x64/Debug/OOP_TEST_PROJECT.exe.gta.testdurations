@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GtaTestDurations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Executable>C:\Users\ava\OneDrive\Documents\OOP\OOP_TEST_PROJECT\x64\Debug\OOP_TEST_PROJECT.exe</Executable>
+  <TestDurations>
+    <TestDuration Test="Testing.Test" Duration="1" />
+    <TestDuration Test="TestCaseName.testconstructora" Duration="1" />
+    <TestDuration Test="TestCaseName.TestName" Duration="1" />
+    <TestDuration Test="TestAt.TestAtSetAndGet" Duration="1" />
+    <TestDuration Test="TestAt.TestOutOfRange" Duration="1" />
+    <TestDuration Test="TestSize.TestEmpty" Duration="1" />
+    <TestDuration Test="TestSize.TestWithTwenty" Duration="1" />
+    <TestDuration Test="Access.test_data_function" Duration="1" />
+    <TestDuration Test="Constructor.default_constructor" Duration="1" />
+    <TestDuration Test="Constructor.test_set_size_constructor" Duration="1" />
+    <TestDuration Test="Constructor.copy_constructor" Duration="1" />
+    <TestDuration Test="Access.at_function_with_bounds" Duration="1" />
+    <TestDuration Test="Access.at_function_with_const_table" Duration="1" />
+    <TestDuration Test="Access.at_invalid_actions" Duration="1" />
+    <TestDuration Test="Access.at_invalid_acions_with_const_table" Duration="1" />
+    <TestDuration Test="Copy.copy_constructor" Duration="1" />
+    <TestDuration Test="Copy.copy_assignment" Duration="1" />
+    <TestDuration Test="Row.valid_actions" Duration="1" />
+    <TestDuration Test="Row.invalid_actions" Duration="1" />
+    <TestDuration Test="Move.move_constructor" Duration="1" />
+    <TestDuration Test="Move.move_assignment" Duration="1" />
+    <TestDuration Test="Resize.resize" Duration="1" />
+    <TestDuration Test="Constructor.test_set_size_constructor_invalid_actions" Duration="1" />
+    <TestDuration Test="Visitor.sum_visitor" Duration="1" />
+    <TestDuration Test="Visitor.pow_of_two" Duration="1" />
+    <TestDuration Test="Visitor.sum_of_items_times_eachother" Duration="1" />
+    <TestDuration Test="Row.const_example" Duration="1" />
+    <TestDuration Test="Iterator.Row_major_iterator" Duration="1" />
+    <TestDuration Test="Iterator.Column_major_iterator" Duration="1" />
+  </TestDurations>
+</GtaTestDurations>
